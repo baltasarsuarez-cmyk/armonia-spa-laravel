@@ -2,8 +2,7 @@
 
 **Estudiante:** [Suarez baltasar]
 **Proyecto:** Sistema de Turnos para un Spa en Laravel (Recuperatorio TPN2)  
-**Video Demo:** [https://drive.google.com/file/d/1KpgLoALBJJO1zACOciUsQuN6mA-CkQ3T/view?usp=sharing]
-
+**Video Demo:** https://drive.google.com/file/d/1wgaf1SOlBH-2CoyIobylbMG9vsgo8gUg/view?usp=sharing
 ---
 
 ## 📋 Descripción del Proyecto
